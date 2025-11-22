@@ -1,0 +1,45 @@
+{
+  "name": "manga-translator-pro",
+  "version": "1.0.0",
+  "description": "Premium manga reader and translator with AI assistance - completely free",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "replit": "EXPO_DEVTOOLS_LISTEN_PORT=5000 PORT=5000 expo start --web --port 5000"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "^6.1.2",
+    "@expo/vector-icons": "^14.0.0",
+    "@huggingface/inference": "^2.6.4",
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "axios": "^1.6.7",
+    "crypto-js": "^4.2.0",
+    "expo": "~51.0.0",
+    "expo-background-fetch": "~12.0.1",
+    "expo-file-system": "~17.0.1",
+    "expo-haptics": "~13.0.1",
+    "expo-linear-gradient": "~13.0.2",
+    "expo-network": "~6.0.1",
+    "expo-status-bar": "~1.12.1",
+    "expo-task-manager": "~11.8.2",
+    "p-queue": "^6.6.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.74.5",
+    "react-native-gesture-handler": "~2.16.1",
+    "react-native-modal": "^13.0.1",
+    "react-native-paper": "^5.12.3",
+    "react-native-reanimated": "~3.10.1",
+    "react-native-vector-icons": "^10.0.3",
+    "react-native-web": "~0.19.10",
+    "tesseract.js": "^5.0.4",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0"
+  },
+  "private": true
+}
